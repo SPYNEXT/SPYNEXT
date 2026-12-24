@@ -1,16 +1,32 @@
-## Hi there 👋
+# Yashim Ibrahim
 
-<!--
-**SPYNEXT/SPYNEXT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Junior Data Analyst
 
-Here are some ideas to get you started:
+I am a Junior Data Analyst based in Kaduna State, Nigeria, open to remote roles. I use SQL, Excel, Power BI, Tableau and Python, with AI-assisted analytics, to clean, analyse and present data clearly.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- **SQL:** querying, filtering, joining and summarising data
+- **Excel:** data cleaning, formulas, pivot tables and charts
+- **Power BI & Tableau:** dashboards and data visualisation
+- **Python:** data analysis and automation
+- **AI-assisted analytics:** supporting analysis, documentation and reporting workflows
+
+## Education
+
+- HND, Federal School of Statistics, Manchok
+
+## Projects
+
+Portfolio projects will be added here as they are completed, including:
+
+- SQL data analysis projects
+- Excel dashboards and reports
+- Power BI / Tableau visualisations
+- Python data-cleaning and analysis notebooks
+
+## Connect
+
+- LinkedIn: https://linkedin.com/in/yashim-ibrahim
+- Location: Kaduna State, Nigeria
+- Open to: remote Junior Data Analyst roles
