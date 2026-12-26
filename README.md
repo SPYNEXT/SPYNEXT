@@ -28,6 +28,14 @@ I am a Junior Data Analyst based in Kaduna State, Nigeria, open to remote roles.
 - Data Visualization — University of Illinois at Urbana-Champaign
 - Accounting Analytics — University of Pennsylvania
 - Introduction to TCP/IP — Yonsei University
+- Machine Learning with Python — IBM
+- Prompt Engineering for ChatGPT — Vanderbilt University
+- Introduction to Artificial Intelligence — IBM
+- Google Data Analytics Capstone — Google
+- Introduction to Generative AI — Google Cloud
+- Data Visualization and Dashboards with Excel and Cognos — IBM
+- Excel Basics for Data Analysis — IBM
+- Health Information Technology Fundamentals — Johns Hopkins University
 
 ## Projects
 
