@@ -1,8 +1,14 @@
 # Yashim Ibrahim
 
-## Junior Data Analyst
+## Senior Data Analyst
 
-I am a Junior Data Analyst based in Kaduna State, Nigeria, open to remote roles. I use SQL, Excel, Power BI, Tableau and Python, with AI-assisted analytics, to clean, analyse and present data clearly.
+Senior Data Analyst with 8+ years of experience since February 2018, working at senior level since March 2022. Based in Kaduna State, Nigeria, and open to remote roles. I use SQL, Excel, Power BI, Tableau and Python, with AI-assisted analytics, to clean, analyse and present data clearly for BI and reporting.
+
+## Experience
+
+- **Senior Data Analyst, Apex** — January 2024–Present
+- **Senior Data Analyst, TechNova** — March 2022–December 2023
+- **Head of ICT, Maryamu and Yakubu Foundation and Educational Skill Acquisition** — February 2018–January 2021
 
 ## Skills
 
@@ -39,15 +45,15 @@ I am a Junior Data Analyst based in Kaduna State, Nigeria, open to remote roles.
 
 ## Projects
 
-Portfolio projects will be added here as they are completed, including:
+Portfolio projects (synthetic data) will be added here as they are completed, including:
 
-- SQL data analysis projects
-- Excel dashboards and reports
-- Power BI / Tableau visualisations
-- Python data-cleaning and analysis notebooks
+- SQL data analysis projects (synthetic data)
+- Excel dashboards and reports (synthetic data)
+- Power BI / Tableau visualisations (synthetic data)
+- Python data-cleaning and analysis notebooks (synthetic data)
 
 ## Connect
 
 - LinkedIn: https://linkedin.com/in/yashim-ibrahim
 - Location: Kaduna State, Nigeria
-- Open to: remote Junior Data Analyst roles
+- Open to: remote Senior Data Analyst roles
